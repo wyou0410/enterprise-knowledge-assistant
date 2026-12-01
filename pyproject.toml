@@ -10,7 +10,7 @@ requires-python = ">=3.11,<3.13"
 license = {file = "LICENSE"}
 readme = "README.md"
 
-dependencies = ["requests==2.34.2", "beautifulsoup4==4.15.0", "PyYAML==6.0.3"]
+dependencies = ["requests==2.34.2", "beautifulsoup4==4.15.0", "PyYAML==6.0.4"]
 
 [project.optional-dependencies]
 test = ["pytest==9.1.1"]
